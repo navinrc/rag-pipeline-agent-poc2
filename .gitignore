@@ -1,0 +1,7 @@
+.env
+vector_db/
+__pycache__/
+*.pyc
+.DS_Store
+.python-version
+.claude/settings.json
